@@ -1,0 +1,4 @@
+model,window,dynamic_window,embedding_dim,epochs,num_negatives,cooc_build_time_sec,training_time_sec,final_loss,num_cooc_pairs,num_train_pairs,total_time_sec
+Word2Vec Skip-gram (full softmax),2,True,100,3,,,687.7374401092529,4328284.181650161,,100000,687.7374401092529
+Word2Vec Skip-gram NEG,2,True,100,3,5.0,,10.896726846694946,1197988.5003763186,,100000,10.896726846694946
+GloVe,2,True,100,3,,1.283761978149414,1.4260921478271484,43259.96353790541,1244090.0,100000,2.7098541259765625
